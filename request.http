@@ -1,0 +1,10 @@
+GET http://localhost:7071/api/ChatSummarizer?name=Anjrot
+
+###
+POST http://localhost:7071/api/ChatSummarizer HTTP/1.1
+Content-Type: "application/json"
+
+{
+  "videoId": "vHcZieP86lQ",
+  "prompt": "dame 2 de los puntos mas importantes del video"
+}
