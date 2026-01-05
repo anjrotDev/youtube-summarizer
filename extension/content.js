@@ -86,7 +86,7 @@
     /**
      * Despues de grabar el video me di cuenta que no hice esta parte
      *
-     * getVideoIds retorna un string por lo que tenemos que parsearlo y convertirlo a string para que funcione
+     * getVideoIds retorna un string por lo que tenemos que parsearlo y convertirlo en un arreglo para que funcione
      */
 
     const parseVideoIds = JSON.parse(getVideoIds.videoIds);
